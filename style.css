@@ -19,6 +19,18 @@ body {
     list-style-type: square;
     padding-left: 20px; 
 }
-a {
+a:link {
+    color: black;
+}
+
+a:visited {
+    color: darkgoldenrod;
+}
+
+a:hover {
+    color: black;
+}
+
+a:active {
     color: black;
 }
