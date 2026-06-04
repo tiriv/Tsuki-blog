@@ -11,9 +11,13 @@ index = <<~HTML
 <title>Tsuki Blog - Strona Główna</title>
 <head><link rel="stylesheet" href="style.css"></head>
 <body>
-    <h1>Tsuki Blog</h1>
-    <ul>#{lista}</ul>
-</body>
+      <div id="kontener">
+          <h1>Tsuki Blog</h1>
+          <ul>
+              #{lista}
+          </ul>
+      </div>
+  </body>
 </html>
 HTML
 
