@@ -7,11 +7,11 @@ body {
 }
 
 #kontener {
-    background-color: #ffffff; /* Białe tło pudełka */
+    background-color: #ffffff; 
     width: 700px;
-    margin: 20px auto; /* Wyśrodkowanie */
+    margin: 20px auto; 
     padding: 20px;
-    border: 4px outset #ffffff; /* Efekt "wypukłości" */
+    border: 4px outset #ffffff; 
 }
 
 /* Wymuszamy kwadraciki dla każdej listy w kontenerze */
