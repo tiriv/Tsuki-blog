@@ -2,7 +2,7 @@
 posty = Dir.glob("posty/*.html").sort.reverse
 
 lista = posty.map do |p|
-  "<li><a href='#{p}'>#{p.split('/').last}</a></li>"
+  "<li><a href='#{p}'>#{File.basename(p, '.html')}</a></li>"
 end.join
 
 index = <<~HTML
