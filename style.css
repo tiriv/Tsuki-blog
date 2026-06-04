@@ -11,7 +11,7 @@ body {
     width: 700px;
     margin: 20px auto; /* Wyśrodkowanie */
     padding: 20px;
-    border: 2px outset #ffffff; /* Efekt "wypukłości" */
+    border: 4px outset #ffffff; /* Efekt "wypukłości" */
 }
 
 /* Wymuszamy kwadraciki dla każdej listy w kontenerze */
