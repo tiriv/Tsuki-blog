@@ -8,10 +8,10 @@ end.join
 index = <<~HTML
 <!DOCTYPE html>
 <html>
-<title>Mój Blog - Strona Główna</title>
+<title>Tsuki Blog - Strona Główna</title>
 <head><link rel="stylesheet" href="style.css"></head>
 <body>
-    <h1>Mój Blog</h1>
+    <h1>Tsuki Blog</h1>
     <ul>#{lista}</ul>
 </body>
 </html>
