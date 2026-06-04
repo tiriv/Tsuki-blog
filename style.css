@@ -3,6 +3,10 @@ body {
     font-family: Tahoma, Verdana, sans-serif;
     margin: 0;
     padding: 0;
+    width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px outset #ffffff;
 }
 
 #kontener {
