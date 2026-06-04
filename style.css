@@ -1,5 +1,5 @@
 body {
-    background-color: #9c8de8; /* To już masz */
+    background-color: #9c8de8; 
     font-family: Tahoma, Verdana, sans-serif;
     margin: 20px;
     padding: 20px;
@@ -14,8 +14,8 @@ body {
     border: 4px outset #ffffff; 
 }
 
-/* Wymuszamy kwadraciki dla każdej listy w kontenerze */
+
 #kontener ul {
     list-style-type: square;
-    padding-left: 20px; /* Dodaje trochę miejsca, żeby kwadraciki nie wychodziły poza tekst */
+    padding-left: 20px; 
 }
