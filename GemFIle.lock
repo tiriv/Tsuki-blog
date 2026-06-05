@@ -1,0 +1,32 @@
+GEM
+  specs:
+    language_server-protocol (3.17.0.5)
+    logger (1.7.0)
+    prism (1.9.0)
+    rbs (4.0.2)
+      logger
+      prism (>= 1.6.0)
+      tsort
+    ruby-lsp (0.26.9)
+      language_server-protocol (~> 3.17.0)
+      prism (>= 1.2, < 2.0)
+      rbs (>= 3, < 5)
+    tsort (0.2.0)
+
+PLATFORMS
+  x64-mingw-ucrt
+
+DEPENDENCIES
+  ruby-lsp
+
+CHECKSUMS
+  bundler (4.0.13) sha256=19f08be7f27022cf0b89f27da0b044ae075e8270a9ef44ad248a932614e1ca3b
+  language_server-protocol (3.17.0.5)
+  logger (1.7.0)
+  prism (1.9.0)
+  rbs (4.0.2)
+  ruby-lsp (0.26.9)
+  tsort (0.2.0)
+
+BUNDLED WITH
+  4.0.13
